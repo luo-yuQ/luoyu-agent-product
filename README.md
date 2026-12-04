@@ -35,4 +35,4 @@ uv run agent-cli --help
 
 This is my first Git experiment.
 
-Main branch: I want version B.
+Resolved: Main version B + Feature version A.
