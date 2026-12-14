@@ -5,7 +5,6 @@ import pathlib
 import httpx
 import pytest
 
-# revision: 015ef 00U80
 FIX = pathlib.Path(__file__).resolve().parents[1] / "fixtures" / "erp"
 BASE = "http://localhost:9100"
 

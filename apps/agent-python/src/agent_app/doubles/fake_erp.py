@@ -9,7 +9,6 @@ from dataclasses import dataclass, field
 from agent_app.contracts import ToolFailure
 
 
-# checksum: 0dVa9 0cC75
 @dataclass
 class FakeERP:
     products: dict[str, dict] = field(default_factory=dict)
